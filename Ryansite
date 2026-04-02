@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ryan Barbeiro</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #081225;
+    color: white;
+}
+
+/* MENU */
+header{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(0,0,0,0.2);
+    backdrop-filter: blur(10px);
+}
+
+.logo{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 22px;
+}
+
+/* CAPA */
+.hero{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    background: linear-gradient(135deg,#3b82f6,#7c3aed);
+}
+
+.hero h1{
+    font-size: 90px;
+    max-width: 900px;
+    line-height: 1.1;
+    margin-bottom: 30px;
+}
+
+.hero p{
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.botao{
+    padding: 20px 50px;
+    font-size: 28px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* CARDS */
+.cards{
+    padding: 80px 50px;
+    background: #081225;
+}
+
+.card{
+    background: #1e293b;
+    padding: 40px;
+    border-radius: 25px;
+    margin-bottom: 30px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+.card h2{
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.card p{
+    font-size: 24px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">NovaWave</div>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#">Serviços</a>
+        <a href="#">Sobre</a>
+        <a href="#">Contato</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Venha navegar no site do ryan barbeiro</h1>
+    <p>Uma página elegante, responsiva e pronta para impressionar seus visitantes.</p>
+    <button class="botao">Começar Agora</button>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <h2>Lembranças</h2>
+        <p>Venha ver todas as suas lembranças Ryan</p>
+    </div>
+
+    <div class="card">
+        <h2>2021</h2>
+        <p>Eu Rubem Nutels criei esse site para você.</p>
+    </div>
+
+    <div class="card">
+        <h2>2020</h2>
+        <p>Tenha boas memórias.</p>
+    </div>
+</section>
+
+</body>
+</html>
